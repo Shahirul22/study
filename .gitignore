@@ -1,0 +1,7 @@
+# course materials (not for public hosting)
+*.pptx
+*.pdf
+*.zip
+*.docx
+*.png
+.claude/

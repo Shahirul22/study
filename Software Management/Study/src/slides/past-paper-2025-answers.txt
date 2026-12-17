@@ -1,0 +1,417 @@
+ SCSE2133 Software Process and Project Management
+
+  Mid Term Test, Semester 1 2025/2026 (17 November 2025) ­ Suggested Answer Scheme
+  Section A: True/False (20 marks) | Section B: Structured (30 marks) | Section C: Problem Solving
+  (50 marks)
+
+  Answers are based only on the lecture slides for Chapters 1­4 (Ch 1 Introduction to SPM; Ch 2 Agile
+  Principles + User Stories notes; Ch 3 DSDM Composition; Ch 4 DSDM Practices). Chapter 5 slides were
+  not available. Where a slide is the source, the chapter and slide are cited in grey italics. These are
+  suggested answers, not the official marking scheme.
+
+SECTION A: TRUE / FALSE QUESTIONS [20 MARKS]
+
+No. Answer Reason
+
+ 1 FALSE The change control process requires the impact of every change request to be analysed
+  on time, scope and budget, not time alone. The Change Control Board then decides on
+  it. (Ch1, slide 49 ­ Change Control Process)
+
+ 2 FALSE Developing the software and running unit and integration tests happen in the Execution
+  phase. The Planning phase defines scope, objectives, resources and budget, schedule,
+  risks and the communication plan. (Ch1, slides 17­19)
+
+ 3 FALSE Project success also depends on user and stakeholder views. Stakeholder satisfaction
+  is a success criterion alongside meeting requirements, on-time delivery, staying within
+  budget, product quality and maintainability. (Ch1, slides 21­22)
+
+ 4 TRUE One reason management control matters is that it builds trust with stakeholders by
+  providing transparency. Monitoring and reporting keep stakeholders informed and
+  accountable. (Ch1, slides 37­38)
+
+ 5 TRUE Project analysis checks whether a project is worth pursuing. Agile promotes early
+  feasibility checks (technical, financial, operational) and risk assessment so time and
+  resources are not wasted. (Ch2, slide 33)
+
+ 6 TRUE The Agile Manifesto (2001, written by 17 software experts) has 4 core values and 12
+  guiding principles. Scrum, Kanban and XP are built on it. (Ch2, slide 7)
+
+ 7 FALSE The Foundations phase sets a firm, agreed baseline of high-level requirements. The
+  Prioritised Requirements List is a mandatory Foundations product, so these
+  requirements are documented and prioritised, not left undocumented. (Ch4, slides 13­15)
+
+ 8 FALSE A timebox ends with a Timebox Close-out that reviews progress. At that point the
+  solution should be fully tested and potentially deployable, but it is not necessarily
+  released. Putting a solution baseline into live use is the job of the separate Deployment
+  phase, which happens per Increment. (Ch4, slides 17, 20, 30)
+
+ 9 TRUE DSDM timeboxes use Timebox Kick-off, frequent stand-ups and Close-out sessions.
+  These make progress and blockers visible and let the empowered team make decisions
+  quickly. Daily stand-ups give the same visibility in other agile methods. (Ch4, slides 17­19;
+
+  Ch2, slide 40)
+
+10 TRUE The Business Sponsor is the most senior project-level business role. It owns the business
+  case and project funding, and must be available to make quick high-level decisions, such
+  as escalated issues. (Ch3, slide 5 ­ Project-level roles)
+SECTION B: STRUCTURED QUESTIONS [30 MARKS]
+
+QUESTION 1 (10 marks) ­ Introduction to Software Project Management
+
+(a) Type of control (8 marks)
+
+No. Control Type  Justification
+  (i) Time Control
+ (ii) Cost Control  The PM forecasts a schedule slip, reallocates resources and adjusts
+ (iii) Scope Control  sprint timelines to keep the original delivery date. (Ch1, slide 40)
+ (iv) Risk Control
+  The PM performs a cost variance analysis and only approves authorised
+  expenditure by freezing non-critical purchases. (Ch1, slide 41)
+
+  New features go through the Change Control Board so deliverables stay
+  aligned with the agreed scope and scope creep is avoided. (Ch1, slide 42)
+
+  The PM identifies a potential problem early, records it (risk register),
+  evaluates its impact and prepares a mitigation (backup) plan. (Ch1, slide
+
+  43)
+
+(b) Factors leading to "Expertise & Resource Limitations" (2 marks)
+
+Evidence in scenario  Factor (Ch1, slide 30)
+
+Front-end developer struggles with the new Inadequate training for modern tools / technologies
+framework chosen by the client
+
+Two experienced testers resign with no  Lack of backup staff with required competencies
+trained replacements
+
+New team members take longer than  Insufficient onboarding for new team members
+expected to understand the system
+
+Developers assigned to tasks outside their Mismatch between roles and expertise
+technical background
+
+QUESTION 2 (10 marks) ­ Composition of DSDM
+
+(a) Classification (5 marks)
+
+No. Answer  Justification (Ch3, slides 6­7)
+  (i) Kanban
+ (ii) DSDM  No fixed iterations. Work is pulled continuously as capacity appears,
+ (iii) Scrum  which suits support and maintenance work.
+ (iv) Kanban
+ (v) Scrumban  DSDM fixes time and cost early and treats scope as variable, managing
+  it with MoSCoW prioritisation.
+
+  Cross-functional team, fixed-length sprints (1­4 weeks), Daily Scrum and a
+  Sprint Review with stakeholders.
+
+  Visualises flow, removes blockers early, uses explicit policies (pull rules,
+  Definition of Done, expedite and hand-off rules) and controls WIP.
+
+  A hybrid: short sprints/ceremonies from Scrum plus Kanban WIP limits
+  to improve flow and reduce bottlenecks.
+(b) Two ways to achieve the DSDM philosophy in the Student Information Portal project (5
+marks)
+
+The philosophy is achieved through clear roles and responsibilities, collaboration and communication,
+and empowered, self-organising teams. The eight principles put it into practice. (Ch3, slides 3­4) Any two of
+the following, well explained:
+
+1. Align the project with clear business goals and deliver frequently (Process + Products). At
+  Feasibility and Foundations, agree a Business Case and a Prioritised Requirements List using
+  MoSCoW, for example "Must: course registration and results view; Should: fee statement; Could:
+  personalised dashboard". Fix time and cost, then deliver the portal in timeboxed increments, with the
+  Must features in the first increment. Students and faculty get usable value early, and lower-priority items
+  can be dropped if time runs short without missing the deadline.
+
+2. Collaboration of motivated, empowered people (People). Assign clear DSDM roles. A Business
+  Visionary (e.g. Registrar's office) owns the vision. Business Ambassadors (e.g. an academic officer
+  and student representatives) work daily with the Solution Developers and Testers in the Solution
+  Development Team. The team is empowered to self-organise and make decisions within agreed
+  boundaries at Timebox Kick-off, stand-ups and Close-out, and to talk face-to-face. This cuts hand-offs
+  and speeds up decisions, so the portal matches what users actually need.
+
+3. (Alternative) Clear roles and responsibilities covering business, technical, management and process
+  interests, such as the Technical Coordinator for architecture and the Project Manager for the Delivery
+  Plan. Every viewpoint is represented and accountability is clear.
+
+QUESTION 3 (10 marks) ­ Software Agile Planning and Control (DSDM products)
+
+Scenario (summary)  DSDM Product  Phase
+
+After each increment: documents delivered (i) Project Review Report  (ii) Deployment (Increment
+outputs, lessons learned, status and
+benefits gained  Retrospective, Ch4 slide 20)
+
+High-level timeline of increments,  (iii) Delivery Plan  (iv) Foundations (outlined in
+milestones and timebox dependencies for
+the first release  Feasibility, baselined at end of
+  Foundations, Ch4 slide 15)
+Business justification, expected value,  (v) Business Case
+cost-benefit rationale: is the project worth  (vi) Feasibility (created in
+pursuing?
+  outline to decide viability, then
+Months after go-live, review whether  (vii) Benefits Assessment  agreed in Foundations, Ch4
+expected business benefits were realised  slides 10­13)
+  (ix) Solution Architecture
+High-level framework of business and  Definition  (viii) Post-Project (Ch4
+technical aspects, flexible for iterative
+development  slides 22­23)
+
+  (x) Foundations (Ch4 slide
+
+  14)
+ SECTION C: PROBLEM SOLVING QUESTIONS [50 MARKS]
+
+QUESTION 1 (25 marks) ­ Hospital Outpatient Scheduling System (HOSS)
+
+(a) Two collaboration-based user stories with acceptance criteria (10 marks)
+
+Format: As a [intended user], I want [intended action], so that [purpose/result], followed by rule-oriented Acceptance Criteria.
+(Ch2 Additional Notes, slides 5­8)
+
+  User Story HOSS-US-01 ­ Book an outpatient appointment
+  As an Appointment Clerk (at the counter or call-centre),
+  I want to book a patient into a standardised provider slot (New, Follow-up or Urgent) and have HOSS
+  confirm the booking automatically,
+  so that double-bookings are eliminated, urgent referrals are seen first and patients arrive at spread-out
+  times instead of the 8­10 AM peak.
+
+  Acceptance Criteria:
+  (AC1) Mandatory data validation: A booking cannot be saved unless Patient ID (MRN/IC), full
+  name, valid mobile number (Malaysian format) and/or email, clinic, provider, slot type and referral
+  source are filled in. Invalid or missing fields are rejected with a field-level error message.
+  (AC2) Slot-type capacity: The system rejects a booking when the provider's capacity cap for that
+  slot type and session is reached, and shows the next available slot of the same type. The same slot
+  can never be booked twice (no double-booking).
+  (AC3) Urgent referral priority: A referral flagged Urgent (e.g. post-discharge) can only be booked
+  into an Urgent slot and is offered the earliest Urgent slot within the clinic's urgent window (e.g. 7
+  days) before any non-urgent request.
+  (AC4) Confirmation: After a successful booking, HOSS sends an SMS/email confirmation with date,
+  time, clinic and arrival window within 1 minute and records the delivery status.
+  (AC5) NFR ­ Performance: A booking (search slot  confirm) completes in  2 seconds at the 95th
+  percentile with 200 concurrent users during the 8­10 AM peak.
+
+  User Story HOSS-US-02 ­ Reminders and waitlist backfill
+  As a Patient (with the HOSS System),
+  I want to receive appointment reminders that let me confirm or cancel, and to have any cancelled slot
+  automatically offered to waitlisted patients,
+  so that no-shows (currently 17­20%) are reduced and freed clinic capacity is used rather than wasted.
+
+  Acceptance Criteria:
+  (AC1) Reminders: HOSS sends reminders 72 hours and 24 hours before the appointment, each
+  with a "Confirm / Cancel" link. Replies update the appointment status immediately.
+  (AC2) Waitlist backfill on cancellation: When an appointment is cancelled, the slot is released and
+  offered within 5 minutes to the highest-priority matching waitlisted patient (same clinic and slot type).
+  Urgent referrals come first, then first-come-first-served.
+  (AC3) Offer expiry: If the offered patient does not accept within 2 hours (or the slot is less than 24
+  hours away and they do not accept within 30 minutes), the offer passes to the next patient on the
+  waitlist.
+  (AC4) Audit & PDPA: Every reminder, confirmation, cancellation and backfill is logged in the audit
+  trail (who, what, when). Patient details are visible only to authorised roles.
+  (AC5) NFR ­ Performance/Reliability: The reminder job processes the full daily volume (1,000
+  visits/day) within 15 minutes, and failed messages are retried up to 3 times.
+(b) Task and sub-task breakdown for HOSS-US-01 (15 marks)
+
+Structure follows Epic  Story  Task  Sub-task, as in the Jira example. (Ch2 Additional Notes, slides 4 and 6)
+
+Epic : Outpatient Appointment Management (HOSS)
+
+ Story : HOSS-US-01 Book an outpatient appointment
+
+ Task 1 : Design UI ­ Booking Form (Counter / Call-centre)
+
+  Sub-task 1.1 : Design booking form layout with mandatory fields ........ [AC1]
+
+  Sub-task 1.2 : Implement client-side validation & error messages ...... [AC1]
+
+  Sub-task 1.3 : Slot picker showing slot type + remaining capacity ...... [AC2]
+
+  Sub-task 1.4 : "Urgent referral" flag & urgent-slot-only filter ........ [AC3]
+
+ Task 2 : Database Setup
+
+  Sub-task 2.1 : Tables ­ patients, providers, templates, slots,
+
+  appointments, referrals ............................... [AC1]
+
+  Sub-task 2.2 : Capacity-cap column per slot type + unique constraint
+
+  (slot_id) to block double-booking ..................... [AC2]
+
+  Sub-task 2.3 : Priority field on referrals (Urgent / Normal) .......... [AC3]
+
+  Sub-task 2.4 : Indexes on (clinic, provider, date, slot_type) .......... [AC5]
+
+ Task 3 : Design Feature ­ Booking API & Business Rules
+
+  Sub-task 3.1 : Server-side validation of mandatory data ............... [AC1]
+
+  Sub-task 3.2 : Capacity check in a DB transaction (row lock) and
+
+  "next available slot" suggestion ..................... [AC2]
+
+  Sub-task 3.3 : Urgent-priority rule ­ earliest Urgent slot first ...... [AC3]
+
+  Sub-task 3.4 : Queue SMS/email confirmation job + delivery status ..... [AC4]
+
+  Sub-task 3.5 : Write audit-trail entry for each booking .............. (PDPA)
+
+ Task 4 : Notification Integration
+
+  Sub-task 4.1 : Integrate SMS / email gateway ......................... [AC4]
+
+  Sub-task 4.2 : Confirmation message template (date, time, clinic,
+
+  arrival window) ...................................... [AC4]
+
+ Task 5 : Testing
+
+  Sub-task 5.1 : Unit tests ­ missing/invalid fields rejected ........... [AC1]
+
+  Sub-task 5.2 : Unit/boundary tests ­ book at cap-1, cap, cap+1;
+
+  concurrent booking of same slot ...................... [AC2]
+
+  Sub-task 5.3 : Integration test ­ urgent referral gets earliest slot .. [AC3]
+
+  Sub-task 5.4 : Integration test ­ confirmation sent  1 minute ........ [AC4]
+
+  Sub-task 5.5 : Load test ­ 200 concurrent users, p95  2 s ............ [AC5]
+
+Traceability summary (sub-task  acceptance criterion):
+
+Acceptance Criterion Implemented by  Verified by
+  5.1
+AC1 Mandatory data  1.1, 1.2, 2.1, 3.1
+validation  5.2
+
+AC2 Slot-type capacity 1.3, 2.2, 3.2  5.3
+/ no double-booking
+  5.4
+AC3 Urgent referral  1.4, 2.3, 3.3  5.5
+priority
+
+AC4 Confirmation  3.4, 4.1, 4.2
+
+AC5 NFR ­  2.4, 3.2
+Performance
+
+The breakdown has 5 main tasks (Design UI, DB setup, Design feature, Notification integration, Testing)
+and more than four sub-tasks. Every sub-task is linked to an acceptance criterion, and every criterion has
+a positive and negative/boundary test, so the story can be shown to meet its Definition of Done. (Ch2
+
+Additional Notes, slides 9­12)
+QUESTION 2 (25 marks) ­ Global Innovations Sdn Bhd (DSDM Foundations Phase)
+
+The Foundations phase must give a firm, agreed baseline from three perspectives: business (Business
+Case, Prioritised Requirements List), solution/technical (Solution Architecture Definition, Development
+Approach Definition) and management (Delivery Plan, Management Approach Definition, Foundations
+Summary). (Ch4, slides 13­15)
+
+(a) Four Foundations products and the challenges they resolve (10 marks)
+
+No. Product  Challenge  Justification / Explanation
+ 1 Business Case  addressed
+
+ 2 Management  (i) Technical  The Business Case states why the inventory system is
+  Approach  documentation  needed: objectives, expected benefits, costs and value.
+  Definition  created without  Once it is agreed in Foundations, every piece of
+  clear business  technical work, including documentation, can be checked
+ 3 Prioritised  alignment  against it. Documents that support no business objective
+  Requirements  are not produced, which follows the agile idea of "just
+  List (PRL), linked  enough" documentation and avoiding waste. (Ch2 slides
+  with the Delivery
+  Plan  48, 61; Ch4 slide 13)
+
+ 4 Solution  (ii) Confusion about  This product defines how the project is governed and
+  Architecture  who approves  controlled: roles and responsibilities, decision-making
+  Definition (SAD)  requirement  authority, escalation routes, and how requirement
+  changes  changes are raised, assessed and approved (e.g.
+  Business Ambassador for detail within a timebox,
+  Business Visionary/Sponsor for scope or business-case
+  changes). Writing this down at Foundations removes
+  confusion over change approval. (Ch4 slide 14; Ch1 slide
+
+  49)
+
+  (iii) Cannot trace  The PRL is mandatory in Foundations. Each
+  business  requirement gets a unique ID and a MoSCoW priority,
+  requirements to  and is linked to the business objective it supports. The
+  deliverable  Delivery Plan, also mandatory and baselined at the end
+  products  of Foundations, maps those requirements to Increments
+  and Timeboxes. Together they give a requirement 
+  increment/timebox  deliverable trail, similar to a
+  requirements traceability matrix. (Ch4 slides 13­15; Ch1
+
+  slide 42)
+
+  (iv) SAD  The SAD is meant to give a high-level framework
+  disconnected from  covering both business and technical aspects. It
+  business needs  should be built from the Business Case and PRL (e.g.
+  stock tracking, reorder processes, reporting) and
+  reviewed with business roles. Grounding the architecture
+  in prioritised business requirements, while keeping it
+  flexible for iterative development, reconnects it to
+  business needs. (Ch4 slides 14, 26)
+
+Also acceptable: the Development Approach Definition (how the solution will be developed and tested, including
+documentation standards) for (i) or (iii), and the Delivery Plan on its own for (iii).
+(b) How effective execution of three DSDM roles would prevent challenges (i)­(iv) (15 marks)
+
+Business Ambassador and Solution Developer belong to the Solution Development Team (business view and solution view).
+The Technical Coordinator is a project-level role (solution/technical view). (Ch3, slide 5)
+
+Role  Specific contributions that would prevent the identified challenges (i­iv)
+
+Business  1. Gives the business view day to day and owns the requirement detail. Prevents (i)
+Ambassador  and (iv). Working inside the Solution Development Team, the Ambassador (e.g. a senior
+  warehouse or stock-control user) explains how inventory is actually managed, helps detail
+  PRL items and writes acceptance criteria. Developers then document and design what the
+  business actually needs. The Ambassador also reviews SAD assumptions against real
+  business processes so the architecture does not drift from business needs.
+
+Technical  2. Acts as the agreed decision-maker for detailed requirement changes and validates
+Coordinator  deliverables. Prevents (ii) and (iii). The Ambassador is empowered to accept, reject or
+  reprioritise requirement detail within the agreed scope, and escalates larger changes to the
+  Business Visionary. This gives the clear approval route that was missing. Because the
+  Ambassador accepts each deliverable against the PRL item and its acceptance criteria,
+  every product can be traced back to a business requirement.
+
+  1. Acts as the project's technical authority and owns the Solution Architecture
+  Definition. Prevents (iv) and (i). The Technical Coordinator makes sure the SAD and
+  technical standards are driven by the Business Case and PRL, working with the Business
+  Visionary. They also set the level of technical documentation in the Development Approach
+  Definition, so only documentation that supports business objectives is produced. This stops
+  "documentation for its own sake".
+
+Solution  2. Governs technical change and keeps solution products traceable. Prevents (ii) and
+Developer  (iii). The Technical Coordinator assesses the technical impact of every requested change
+  and agrees technical changes, while business changes stay with the business roles. This
+  makes it clear who approves what. They also require design and build artefacts to reference
+  PRL IDs, so requirement  architecture component  deliverable can be traced.
+
+  1. Builds and documents the solution with the business, iteratively. Prevents (i) and
+  (iv). Solution Developers model and build in close collaboration with the Business
+  Ambassador through workshops, prototypes and timebox reviews. Their models and code
+  show the real business processes, and documentation is kept "just enough" and tied to the
+  requirements being delivered. If they find the SAD does not fit a business scenario, they
+  raise it early.
+
+  2. Works only on prioritised, approved requirements and records traceability.
+  Prevents (ii) and (iii). Developers take work only from the agreed PRL and Timebox
+  objectives. Any new or changed request goes through the defined route (Business
+  Ambassador or Technical Coordinator) instead of being accepted informally. Each task,
+  commit, test and deliverable is tagged with its requirement ID and checked against its
+  acceptance criteria, so traceability is built into the work as it is done.
+
+Analysis: The challenges come from weak role execution, not from missing technique. The Business
+Ambassador keeps business needs and change decisions clear. The Technical Coordinator connects
+business needs to a sound, business-driven architecture and controls technical change. The Solution
+Developer turns approved, prioritised requirements into traceable deliverables. When all three work
+together, with clear responsibilities, collaboration and empowered decision-making, which is the DSDM
+philosophy (Ch3, slide 3), the Foundations phase gives the firm baseline it is meant to give before Evolutionary
+Development starts.
+

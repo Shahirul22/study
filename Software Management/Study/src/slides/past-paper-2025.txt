@@ -1,0 +1,316 @@
+
+
+  
+
+SUBJECT CODE  :  SCSE2133
+
+SUBJECT NAME  :  SOFTWARE PROCESS AND PROJECT
+
+  MANAGEMENT
+
+SECTION  :  01-03
+
+TIME  :  1.45 PM - 3.45 PM (2 HOURS)
+
+DATE/DAY  :  17 NOVEMBER 2025 (MONDAY)
+
+VENUES  :  T04
+
+______________________________________________________________________________________
+
+INSTRUCTIONS:  20 MARKS
+This booklet consists of 3 SECTIONS with a total of 100 marks.  30 MARKS
+SECTION A: TRUE/FALSE QUESTIONS  50 MARKS
+SECTION B: STRUCTURED QUESTIONS
+SECTION C: PROBLEM SOLVING QUESTIONS
+ANSWER ALL QUESTIONS IN THE GIVEN ANSWER BOOKLET.
+
+Additional answer sheets will be given upon request.
+
+  Name
+  I/C No.
+  Year / Course
+  Section
+  Lecturer Name
+
+  This question booklet consists of SIX (6) printed pages excluding this page.
+SECTION A: TRUE/FALSE QUESTIONS  [20 MARKS]
+
+There are 10 (TEN) questions in this section. For each statement given in this section, identify
+
+whether the statement is TRUE/FALSE. Give a reason for your answer. Each question carries
+
+2 (TWO) marks
+
+No. Question
+
+ 1 The impact of changes should only be analyzed for time, not for scope and budget.
+
+  In the software project management life cycle, the planning phase is where key activities
+ 2
+
+  such as developing the software and conducting integration tests take place.
+
+  Project success is defined only by technical performance and not by user or stakeholder
+ 3
+
+  perspectives.
+
+  One key benefit of management control is maintaining transparency to strengthen
+ 4
+
+  stakeholder relationships.
+
+ 5 Agile promotes early feasibility checks and risk assessment to avoid wasted time and
+  resources.
+
+ 6 Based on Agile Manisfesto, Agile Methodology consists of 4 values and 12 principles.
+
+ 7 The Foundations phase keeps high level requirements undocumented to avoid const
+  raining teams later.
+
+ 8 Dynamic System Development Methods (DSDM) requires every timebox to end with a
+  production deployment.
+
+ 9 Daily or frequent stand-up sessions (e.g. timebox kick-off/checkpoints) are used in
+  DSDM to maintain visibility and enable rapid decision-making.
+  The Business Sponsor is accountable for the business case and funding and must be
+
+10 available to make rapid, high-level decisions.
+
+  Page 1 of 6
+SECTION B: STRUCTURED QUESTIONS  [30 MARKS]
+
+There are 3 (THREE) structured questions. Answer ALL questions. The marks for each part of
+
+the question are as indicated.
+
+QUESTION 1 (10 MARKS)
+This question is about the introduction to software project management.
+
+(a) Each question presents a scenario, and you must identify which type of control (Time, Cost,
+
+Scope, Risk, Quality, or Communication) applies.  (8 marks)
+
+  Scenario  Identification
+A project manager notices that several tasks are slipping behind  (i)
+schedule due to unexpected technical issues. To get the project  (ii)
+back on track, they reassign resources and adjust sprint  (iii)
+timelines to meet the original delivery date.  (iv)
+During a progress review, the project team realizes the actual
+spending is exceeding the planned budget. The manager
+performs a cost variance analysis and freezes non-critical
+purchases to stay within the budget.
+A new client requests additional reporting features that were not
+part of the original agreement. The project manager consults the
+change control board before approving the addition, ensuring
+deliverables remain aligned with the initial scope.
+During development, a potential issue is discovered a
+third-party API used by the project might be discontinued soon.
+The manager documents the risk, evaluates its impact, and
+prepares a backup integration plan.
+
+(b)Based on the following scenario, identify four (4) factors that have led to "Expertise &
+  Resource Limitations" in this project.
+  You are the project manager of a software development team building a new e-learning
+  system. Midway through the project, several problems begin to surface. The front-end
+  developer struggles to use the new framework chosen by the client. Two experienced testers
+  resign, leaving no trained replacements. The new team members are taking longer than
+
+  Page 2 of 6
+expected to understand the system. Additionally, some developers are assigned to tasks that
+
+do not match their technical backgrounds.  (2 marks)
+
+QUESTION 2 (10 MARKS)
+This question is about the composition of Dynamic System Development Method.
+
+(a) Each question presents a scenario, and you must classify it with the correct answer (5 marks)
+
+  Scenario  Identification
+A support team uses a task board to track ongoing work. There  (i)
+are no fixed iterations, and new tasks are pulled continuously as  (ii)
+capacity allows.  (iii)
+The team applies MoSCoW prioritization to manage changing  (iv)
+requirements while maintaining fixed time and cost constraints.  (v)
+A cross-functional team works in 2-week sprints, conducts
+daily stand-up, and reviews increments with stakeholders at the
+end of each sprint.
+Track how items move and remove blockers early. Make
+policies explicit. Definition of Done, pull rules, "when to
+expedite," handoff rules.
+A project team mixes short sprints for feature development with
+Kanban-style work in progress limits to improve flow and
+reduce bottlenecks.
+
+(b)A project team in UTM is developing a new Student Information Portal. The project manager
+
+reminds the team of the DSDM philosophy.
+
+"Best business value emerges when projects are aligned to clear business goals, deliver
+
+frequently and involve the collaboration of motivated and empowered people."
+
+Based on the DSDM philosophy above, explain TWO(2) ways this philosophy can be
+
+achieved in practice.  (5 marks)
+
+  Page 3 of 6
+QUESTION 3 (10 MARKS)
+This question is about the software agile planning and control.
+
+(a) Each scenario describes a situation in a DSDM project. Identify the correct product and the
+
+appropriate phase it belongs to.  (10 marks)
+
+  Scenario  DSDM Product  Phase
+  (ii)
+After each increment, the team documents  (i)  (iv)
+  (vi)
+delivered outputs, gathers lessons learned, and  (viii)
+  (x)
+reports the project's current status and benefits
+
+gained.
+
+The project manager produces a high-level  (iii)
+
+timeline showing increments, key milestones,
+
+and dependencies between timeboxes for the
+
+first release.
+
+The team prepares a document outlining the  (v)
+
+project's business justification, expected value,
+
+and cost-benefit rationale to ensure the project is
+
+worth pursuing.
+
+After the solution has been in use for several  (vii)
+
+months, a follow-up review measures whether
+
+the expected business benefits have been
+
+realized.
+
+Architects create a high-level framework  (xi)
+
+describing both business and technical aspects of
+
+the system, ensuring flexibility for iterative
+
+development.
+
+  Page 4 of 6
+SECTION C: PROBLEM SOLVING QUESTIONS  [50 MARKS]
+
+There is 2 (TWO) problem solving question. Answer ALL question. The marks for each part of
+
+the question are as indicated.
+
+QUESTION 1 (25 Marks)
+Case study: Hospital Outpatient Scheduling System (HOSS)
+
+A busy public hospital runs 14 outpatient clinics that collectively see 1,000 visits/day.
+Appointments are made by phone and at counters; clinicians keep inconsistent Excel templates,
+causing double-bookings, long queues at 8­10AM, and 17­20% no-shows. Walk-ins compete
+with scheduled patients. There is no automated waitlist or reminder workflow, and urgent
+referrals (e.g., post-discharge) are not prioritized. The hospital wants a centralized, role-based
+web system that: (1) standardizes provider templates with slot types (New, Follow-up, Urgent)
+and capacity caps; (2) books via portal, counter, or call-center; (3) sends
+confirmations/reminders; (4) auto-backfills from a waitlist when cancellations occur; (5)
+dashboards live delays; and (6) provides audit trails and PDPA-compliant access. Key
+stakeholders: patients, appointment clerks, clinic nurses, clinicians, operations manager, and
+IT/compliance.
+
+(a) Using the case study above, write TWO(2) collaboration-based high-level user stories that
+
+spans at least one role (e.g., Appointment Clerk, Patient, Clinician, System) describing how
+
+HOSS books, confirms, or backfills outpatient appointments to reduce no-shows and peaks.
+
+Then write at least THREE (3) clear acceptance criteria to verify each stories (cover:
+
+mandatory data validation, slot-type capacity, urgent referral priority, reminders, waitlist
+
+backfill on cancellation, and one NFR such as performance).  (10 marks)
+
+(b)Select ONE (1) of your stories in Question 1(a) and break it down into Tasks and Sub-tasks
+
+to show how the story will be implemented.
+
+Your breakdown must :
+
+ Include at least FOUR (4) main Tasks such as Design UI,DB setup, Design feature, unit
+
+  tests related to your story.
+
+ Include at least FOUR (4) Sub-tasks total, each linked to an acceptance criterion from
+
+  part (a).
+
+  (15 marks)
+
+  Page 5 of 6
+QUESTION 2 (25 Marks)
+
+Global Innovations Sdn Bhd is developing a new inventory management system using DSDM.
+The project has completed the Feasibility Phase and is currently in the Foundations Phase.
+However, the team is experiencing several challenges:
+
+  i. The development team is creating technical documentation without clear business
+  alignment
+
+  ii. There is confusion about who should approve requirement changes during the
+  Foundations Phase
+
+  iii. The team cannot clearly trace how business requirements translate into deliverable
+  products
+
+  iv. The Solution Architecture Definition seems disconnected from the actual business needs
+
+Note:
+
+  The Foundations Phase in DSDM aims to establish a firm and agreed upon baseline of
+  requirements, architecture, and responsibilities before development begins.
+
+  Marks will be awarded for clarity, relevance of selected products/roles, and the strength
+  of justification or analysis.
+
+a) Identify four (4) relevant DSDM products required during the Foundations Phase and justify
+
+how each product helps resolve the specific challenges listed (i­iv). Your answer should clearly
+
+link each product to the issue it addresses.  
+
+  (10 marks)
+
+  Product  Challenge/issue addresses  Justification/Explanation
+  1.
+  2.
+  3.
+  4
+
+b) Analyze how effective execution of the Business Ambassador, Technical Coordinator, and
+Solution Developer roles could have prevented challenges (i­iv). In your answer, explain how
+each role contributes to aligning technical work with business needs, managing requirement
+changes, and ensuring traceability between requirements and deliverables. 
+
+  (15 marks)
+
+  Roles  Specific contributions that would prevent the identified challenges
+  (i-iv)
+  Business
+  Ambassador  1.
+  Technical  2.
+  Coordinator  1.
+  Solution  2.
+  Developter  1.
+  2.
+
+  Page 6 of 6
+
