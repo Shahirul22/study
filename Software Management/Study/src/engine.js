@@ -110,6 +110,10 @@ function home() {
   if (next) { const b = el(`<button class="btn">${icon('play')} ${S.pos[next.id] ? 'Continue' : 'Start'}: ${esc(next.title)}</button>`); b.onclick = () => go(() => playLesson(next.id)); hero.appendChild(b); }
   else hero.appendChild(el(`<div style="margin-top:12px;font-weight:700">All lessons done. Go to the Exam lab.</div>`));
   w.appendChild(hero);
+  if (practiceSets().length) { const ps = practiceSets(), pd = ps.filter(g => S.done['g:' + g.id]).length;
+    w.appendChild(el(`<div class="sec">Midterm review: start here</div>`));
+    const pb = el(`<button class="les card" style="margin-bottom:8px"><span class="st">${pd === ps.length ? icon('check') : icon('star')}</span><span class="t"><b>Midterm practice questions</b><br><span class="small mute">ParcelPro, EventSphere, UniManage, ShopFlow · ${pd}/${ps.length} done</span></span><span class="m">${ps.reduce((s, g) => s + (g.mins || 12), 0)} min</span></button>`);
+    pb.onclick = () => go(() => practiceHome()); w.appendChild(pb); }
   const days = el('<div class="days"></div>');
   DAYS.forEach(d => { const ls = lessonsOfDay(d), dn = ls.filter(l => S.done[l.id]).length;
     const b = el(`<button class="day ${d === td ? 'on' : ''}"><b>Day ${d}</b><span>${esc(fmtDay(d))}</span><div class="bar"><i style="width:${ls.length ? dn / ls.length * 100 : 0}%"></i></div></button>`);
@@ -119,6 +123,7 @@ function home() {
   const q = el('<div class="quick"></div>');
   [['cards', 'c-violet', 'Flashcards', `${due} due · all unlocked`, () => go(() => flashHome())],
    ['target', 'c-red', 'Miss pile', `${misses} to retry`, () => go(() => missPlay())],
+   ['star', 'c-pink', 'Midterm practice', 'Review questions, 4 cases', () => go(() => practiceHome())],
    ['pen', 'c-teal', 'Exam lab', 'Past paper, mock, drills', () => go(() => examHome())],
    ['clipboard', 'c-amber', 'Cram sheets', 'One page per chapter', () => go(() => cramView())],
    ['sync', 'c-mgt', 'Move progress', 'Phone ⇄ laptop code', () => go(() => syncView())]].forEach(([ic, c, t, s, f]) => {
@@ -407,7 +412,7 @@ const R = {
 /* ---------- miss pile ---------- */
 function findCheck(key) {
   const [lid, i] = key.split('#');
-  if (lid.startsWith('g:')) { const g = EXAM.gym.find(x => 'g:' + x.id === lid); return g && g.reels[+i] ? { r: g.reels[+i], ctx: 'Exam lab · ' + g.title } : null; }
+  if (lid.startsWith('g:')) { const g = EXAM.gym.find(x => 'g:' + x.id === lid); return g && g.reels[+i] ? { r: g.reels[+i], ctx: (g.group ? 'Midterm practice · ' : 'Exam lab · ') + g.title } : null; }
   const L = LES[lid]; return L && L.reels[+i] ? { r: L.reels[+i], ctx: `Ch ${chLabel(CHOF[lid])} · ${L.title}` } : null;
 }
 function missPlay() {
@@ -462,6 +467,22 @@ function cramView() {
     w.appendChild(g); });
 }
 
+/* ---------- drill button (Exam lab and Midterm practice) ---------- */
+function gymButton(g, exit, label) { const dn = S.done['g:' + g.id];
+  const b = el(`<button class="les card ${dn ? 'done' : ''}" style="margin-bottom:8px"><span class="st">${dn ? icon('check') : icon('bolt')}</span><span class="t">${esc(g.title)}</span><span class="m">${dn && dn.total ? Math.round(dn.score / dn.total * 100) + '% · ' : ''}${g.mins || 12} min</span></button>`);
+  b.onclick = () => go(() => player(g.reels.map((r, i) => ({ r, key: `g:${g.id}#${i}`, ctx: label + ' · ' + g.title })), { title: g.title, exit, onDone: (s, t) => { S.done['g:' + g.id] = { score: s, total: t, at: Date.now() }; save(); } }));
+  return b; }
+
+/* ---------- midterm practice (lecturer's review questions) ---------- */
+const practiceSets = () => EXAM.gym.filter(g => g.group);
+function practiceHome() {
+  const a = app(); a.innerHTML = ''; const w = el('<div class="wrap"></div>'); a.appendChild(w); w.appendChild(topbar('Midterm practice'));
+  const ps = practiceSets(), dn = ps.filter(g => S.done['g:' + g.id]).length;
+  w.appendChild(el(`<p class="small mute" style="margin:4px 2px 12px">The review questions given for the midterm, case by case: read the case, learn the idea, check yourself, then write the real answer and mark it against the model. Start with the method. ${dn}/${ps.length} done.</p>`));
+  w.appendChild(el(`<div class="sec">${esc((ps[0] && ps[0].group) || 'Practice')}</div>`));
+  ps.forEach(g => w.appendChild(gymButton(g, practiceHome, 'Midterm practice')));
+}
+
 /* ---------- exam lab ---------- */
 function examHome() {
   const a = app(); a.innerHTML = ''; const w = el('<div class="wrap"></div>'); a.appendChild(w); w.appendChild(topbar('Exam lab'));
@@ -470,13 +491,7 @@ function examHome() {
     const b = el(`<button class="les card" style="margin-bottom:8px"><span class="st">${icon('doc')}</span><span class="t"><b>${esc(p.title)}</b><br><span class="small mute">${esc(p.scope || '')}${got}</span></span><span class="m">${p.mins || 120} min</span></button>`);
     b.onclick = () => go(() => paperView(p.id)); w.appendChild(b); });
   w.appendChild(el(`<div class="sec">Drills (10 to 15 min)</div>`));
-  const gymBtn = g => { const dn = S.done['g:' + g.id];
-    const b = el(`<button class="les card ${dn ? 'done' : ''}" style="margin-bottom:8px"><span class="st">${dn ? icon('check') : icon('bolt')}</span><span class="t">${esc(g.title)}</span><span class="m">${dn && dn.total ? Math.round(dn.score / dn.total * 100) + '% · ' : ''}${g.mins || 12} min</span></button>`);
-    b.onclick = () => go(() => player(g.reels.map((r, i) => ({ r, key: `g:${g.id}#${i}`, ctx: 'Exam lab · ' + g.title })), { title: g.title, exit: examHome, onDone: (s, t) => { S.done['g:' + g.id] = { score: s, total: t, at: Date.now() }; save(); } }));
-    w.appendChild(b); };
-  EXAM.gym.filter(g => !g.group).forEach(gymBtn);
-  [...new Set(EXAM.gym.filter(g => g.group).map(g => g.group))].forEach(grp => {
-    w.appendChild(el(`<div class="sec">${esc(grp)}</div>`)); EXAM.gym.filter(g => g.group === grp).forEach(gymBtn); });
+  EXAM.gym.filter(g => !g.group).forEach(g => w.appendChild(gymButton(g, examHome, 'Exam lab')));
 }
 function paperView(pid) {
   const p = EXAM.papers.find(x => x.id === pid); const sv = S.ex[pid] = S.ex[pid] || { a: {}, m: {} };

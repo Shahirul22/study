@@ -1,9 +1,9 @@
 // Case-study practice: Agile and DSDM practice questions (ParcelPro, EventSphere, UniManage, ShopFlow).
-// Standalone drill group shown in the Exam lab under its own heading (not part of any day).
+// Standalone set: shown as "Midterm practice" on the home screen, separate from the Exam lab and not part of any day.
 // Model answers are suggested, not official. Slide refs: Ch1..Ch5 = chapter decks, "Add." = Ch2 additional notes on user stories.
 
 (function () {
-const GROUP = 'Case-study practice: Agile and DSDM';
+const GROUP = 'Midterm practice questions: Agile and DSDM';
 
 /* ---------- case texts (restated inside every write question that uses them) ---------- */
 const PP_BRIEF = `<b>Case: ParcelPro</b><br>
