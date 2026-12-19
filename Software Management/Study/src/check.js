@@ -109,6 +109,7 @@ for (const n of names) {
 function checkExam() {
   global.EXAM = { papers: [], gym: [] };
   try { require(path.join(dir, 'exam.js')); } catch (e) { console.log('exam: LOAD FAILED ' + e.message); errors++; return; }
+  if (fs.existsSync(path.join(dir, 'practice.js'))) { try { require(path.join(dir, 'practice.js')); } catch (e) { console.log('practice: LOAD FAILED ' + e.message); errors++; return; } }
   console.log('\n== exam');
   for (const p of EXAM.papers) {
     let total = 0;

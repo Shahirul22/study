@@ -470,10 +470,13 @@ function examHome() {
     const b = el(`<button class="les card" style="margin-bottom:8px"><span class="st">${icon('doc')}</span><span class="t"><b>${esc(p.title)}</b><br><span class="small mute">${esc(p.scope || '')}${got}</span></span><span class="m">${p.mins || 120} min</span></button>`);
     b.onclick = () => go(() => paperView(p.id)); w.appendChild(b); });
   w.appendChild(el(`<div class="sec">Drills (10 to 15 min)</div>`));
-  EXAM.gym.forEach(g => { const dn = S.done['g:' + g.id];
+  const gymBtn = g => { const dn = S.done['g:' + g.id];
     const b = el(`<button class="les card ${dn ? 'done' : ''}" style="margin-bottom:8px"><span class="st">${dn ? icon('check') : icon('bolt')}</span><span class="t">${esc(g.title)}</span><span class="m">${dn && dn.total ? Math.round(dn.score / dn.total * 100) + '% · ' : ''}${g.mins || 12} min</span></button>`);
     b.onclick = () => go(() => player(g.reels.map((r, i) => ({ r, key: `g:${g.id}#${i}`, ctx: 'Exam lab · ' + g.title })), { title: g.title, exit: examHome, onDone: (s, t) => { S.done['g:' + g.id] = { score: s, total: t, at: Date.now() }; save(); } }));
-    w.appendChild(b); });
+    w.appendChild(b); };
+  EXAM.gym.filter(g => !g.group).forEach(gymBtn);
+  [...new Set(EXAM.gym.filter(g => g.group).map(g => g.group))].forEach(grp => {
+    w.appendChild(el(`<div class="sec">${esc(grp)}</div>`)); EXAM.gym.filter(g => g.group === grp).forEach(gymBtn); });
 }
 function paperView(pid) {
   const p = EXAM.papers.find(x => x.id === pid); const sv = S.ex[pid] = S.ex[pid] || { a: {}, m: {} };
